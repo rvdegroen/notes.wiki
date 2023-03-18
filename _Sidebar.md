@@ -1,0 +1,43 @@
+## Libraries
+
+- [Vite](https://github.com/rvdegroen/notes/wiki/Vite) ✔✔
+- [React](https://github.com/rvdegroen/notes/wiki/React) ✔✔
+- [D3.js](https://github.com/rvdegroen/notes/wiki/D3.js) ✔✔
+- [LottieFiles](https://github.com/rvdegroen/notes/wiki/Lottiefiles) ✔✔
+- [Lodash](https://github.com/rvdegroen/notes/wiki/Lodash) ✔✔
+- [Date fns](https://github.com/rvdegroen/notes/wiki/Date-fns) ✔✔
+- [Javascript Cookie](https://github.com/rvdegroen/notes/wiki/Javascript-Cookie) ✔✔
+- [Jwt Decode](https://github.com/rvdegroen/notes/wiki/Jwt-Decode) ✔✔
+- [Tailwind](https://github.com/rvdegroen/notes/wiki/Tailwind) ✔✔
+- [Sass](https://github.com/rvdegroen/notes/wiki/Sass) ✔✔
+- [GSAP](https://github.com/rvdegroen/notes/wiki/GSAP)✔✔
+- [Axios](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Axios)✔✔
+
+## CSS
+
+- [Animatie](https://github.com/rvdegroen/notes/wiki/wiki/Animatie) ✔
+- [Kleur](https://github.com/rvdegroen/notes/wiki/Kleur) ✔
+- [Gradients](https://github.com/rvdegroen/notes/wiki/Gradients) ✔
+- [Vormpjes maken](https://github.com/rvdegroen/notes/wiki/Vormpjes-maken) ✔
+- [Filters](https://github.com/rvdegroen/notes/wiki/Filters) ✔
+
+## Other
+
+- [Hash Routing](https://github.com/rvdegroen/notes/wiki/Hash-Routing)✔✔
+
+## Deployment
+
+- [Vercel](https://github.com/rvdegroen/notes/wiki/Vercel) ✔✔
+
+## Weekly Nerd Guest Lectures
+
+- [Campspace](https://github.com/rvdegroen/notes/wiki/Campspace) ✔✔
+- [Deanna Bosschert](https://github.com/rvdegroen/notes/wiki/Deanna-Bosschert) ✔✔
+- [Extra Notes](https://github.com/rvdegroen/notes/wiki/Extra-Notes)
+
+## Other Guests Lectures
+
+- [Cas Obdamn](https://github.com/rvdegroen/notes/wiki/Cas-Obdamn) ✔✔
+- [Wimer Hazenberg](https://github.com/rvdegroen/notes/wiki/Wimer-Hazenberg) ✔✔
+- [Roos Verkade](https://github.com/rvdegroen/notes/wiki/Roos-Verkade) ✔✔
+- [Kilian Valkhof](https://github.com/rvdegroen/notes/wiki/Kilian-Valkhof) ✔✔
