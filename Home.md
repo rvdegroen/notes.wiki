@@ -1,0 +1,1 @@
+This is a wiki for all of my (school) notes, so I don't lose track of them. It's mostly for personal use.
