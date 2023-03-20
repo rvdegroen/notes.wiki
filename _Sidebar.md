@@ -9,7 +9,6 @@
 - [Javascript Cookie](https://github.com/rvdegroen/notes/wiki/Javascript-Cookie) ✔✔
 - [Jwt Decode](https://github.com/rvdegroen/notes/wiki/Jwt-Decode) ✔✔
 - [Tailwind](https://github.com/rvdegroen/notes/wiki/Tailwind) ✔✔
-- [Sass](https://github.com/rvdegroen/notes/wiki/Sass) ✔✔
 - [GSAP](https://github.com/rvdegroen/notes/wiki/GSAP)✔✔
 - [Axios](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Axios)✔✔
 
@@ -20,6 +19,13 @@
 - [Gradients](https://github.com/rvdegroen/notes/wiki/Gradients) ✔
 - [Vormpjes maken](https://github.com/rvdegroen/notes/wiki/Vormpjes-maken) ✔
 - [Filters](https://github.com/rvdegroen/notes/wiki/Filters) ✔
+
+## Optimization
+
+- [Application Optimization](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Application-Optimization)✔✔
+- [Compress Assets](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Compress-Assets)✔✔
+- [Sass](https://github.com/rvdegroen/notes/wiki/Sass) ✔✔
+- [Gulp](https://github.com/rvdegroen/notes/wiki/Gulp) ✔✔
 
 ## Other
 
