@@ -39,6 +39,7 @@
 
 - [Campspace](https://github.com/rvdegroen/notes/wiki/Campspace) ✔✔
 - [Deanna Bosschert](https://github.com/rvdegroen/notes/wiki/Deanna-Bosschert) ✔✔
+- [Cyd Stumpel](https://github.com/rvdegroen/notes/wiki/Cyd-Stumpel) ✔✔
 - [Extra Notes](https://github.com/rvdegroen/notes/wiki/Extra-Notes)
 
 ## Other Guests Lectures
