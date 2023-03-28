@@ -31,6 +31,12 @@ On the [documentation](https://sass-lang.com/guide) it is stated that "you can w
 
 You can also download the "Live Sass Compiler" as extension, you don't have to use the CLI. Just make sure you have this enabled. You can check this by looking at the bottom of your screen in your code editor where it will say "Watch Sass", this means the extension is disabled OR "Watching", this means the extension is enabled. 
 
+### Compressing
+
+To compress your Sass files, you can use the following line in your terminal: 
+
+`sass --watch --style=compressed public/style/style.scss:public/style/style.css`
+
 ## Variables
 
 With Sass variables, you can store things like colors or any CSS value that you want to reuse. You can use the `$` symbol to make something a variable.
