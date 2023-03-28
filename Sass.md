@@ -1,3 +1,5 @@
+# Table of Contents
+
 - [What is Sass?](#what-is-tailwind-css-)
 - [Why use Sass?](#why-use-tailwind-)
 - [How do you use Sass?](#how-do-you-use-tailwind-)
