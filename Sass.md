@@ -29,6 +29,8 @@ In order for Sass to be read, these files first need be to compiled into CSS fil
 
 On the [documentation](https://sass-lang.com/guide) it is stated that "you can watch and output to directories by using folder paths as your input and output, and separating them with a colon. In this example: `sass --watch app/sass:public/stylesheets`. Sass would watch all files in the app/sass folder for changes, and compile CSS to the public/stylesheets folder."
 
+You can also download the "Live Sass Compiler" as extension, you don't have to use the CLI. Just make sure you have this enabled. You can check this by looking at the bottom of your screen in your code editor where it will say "Watch Sass", this means the extension is disabled OR "Watching", this means the extension is enabled. 
+
 ## Variables
 
 With Sass variables, you can store things like colors or any CSS value that you want to reuse. You can use the `$` symbol to make something a variable.
