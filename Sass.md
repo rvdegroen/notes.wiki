@@ -1,3 +1,5 @@
+# Table of Contents
+
 - [What is Sass?](#what-is-tailwind-css-)
 - [Why use Sass?](#why-use-tailwind-)
 - [How do you use Sass?](#how-do-you-use-tailwind-)
@@ -28,6 +30,14 @@ First we have to install Sass. You can install Sass in different ways, but this 
 In order for Sass to be read, these files first need be to compiled into CSS files, before they can be used on the web. To do this, we can `watch` individual files or directories with the `--watch` flag. This will look for changes in the Sass file and re-compiles it into CSS whenever a change has been found, or in other words: when you save it.
 
 On the [documentation](https://sass-lang.com/guide) it is stated that "you can watch and output to directories by using folder paths as your input and output, and separating them with a colon. In this example: `sass --watch app/sass:public/stylesheets`. Sass would watch all files in the app/sass folder for changes, and compile CSS to the public/stylesheets folder."
+
+You can also download the "Live Sass Compiler" as extension, you don't have to use the CLI. Just make sure you have this enabled. You can check this by looking at the bottom of your screen in your code editor where it will say "Watch Sass", this means the extension is disabled OR "Watching", this means the extension is enabled. 
+
+### Compressing
+
+To compress your Sass files, you can use the following line in your terminal: 
+
+`sass --watch --style=compressed public/style/style.scss:public/style/style.css`
 
 ## Variables
 

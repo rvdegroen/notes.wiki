@@ -10,7 +10,7 @@
 - [Jwt Decode](https://github.com/rvdegroen/notes/wiki/Jwt-Decode) ✔✔
 - [Tailwind](https://github.com/rvdegroen/notes/wiki/Tailwind) ✔✔
 - [GSAP](https://github.com/rvdegroen/notes/wiki/GSAP)✔✔
-- [Axios](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Axios)✔✔
+- [Axios](https://github.com/rvdegroen/notes/wiki/Axios)✔✔
 
 ## CSS
 
@@ -30,6 +30,7 @@
 ## Other
 
 - [Hash Routing](https://github.com/rvdegroen/notes/wiki/Hash-Routing)✔✔
+- [Templating engine](https://github.com/rvdegroen/notes/wiki/templating) ✔✔
 
 ## Deployment
 
@@ -39,8 +40,8 @@
 
 - [Campspace](https://github.com/rvdegroen/notes/wiki/Campspace) ✔✔
 - [Deanna Bosschert](https://github.com/rvdegroen/notes/wiki/Deanna-Bosschert) ✔✔
-- [Cyd-Stumpel](https://github.com/rvdegroen/notes/wiki/Cyd-Stumpel) ✔✔
-- [Aaron-Gustafson](https://github.com/rvdegroen/notes/wiki/Aaron-Gustafson)
+- [Cyd Stumpel](https://github.com/rvdegroen/notes/wiki/Cyd-Stumpel) ✔✔
+- [Aaron Gustafson](https://github.com/rvdegroen/notes/wiki/Aaron-Gustafson)
 - [Extra Notes](https://github.com/rvdegroen/notes/wiki/Extra-Notes)
 
 ## Other Guests Lectures
