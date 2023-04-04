@@ -26,6 +26,7 @@
 - [Compress Assets](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Compress-Assets)✔✔
 - [Sass](https://github.com/rvdegroen/notes/wiki/Sass) ✔✔
 - [Gulp](https://github.com/rvdegroen/notes/wiki/Gulp) ✔✔
+- [Fonts-Optimization](https://github.com/rvdegroen/notes/wiki/Fonts-Optimization) ✔✔
 
 ## Other
 
