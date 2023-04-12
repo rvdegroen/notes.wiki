@@ -69,6 +69,4 @@ Hij heeft custom properties in CSS gemaakt (d.m.v. animations te gebruiken).
 
 # Reflectie
 
-Ik vond de presentatie wel interessant, maar ik vond het een beetje moeilijk te volgen. Dit is meer een persoonlijk probleem als er geen duidelijke structuur in een presentatie plaats vind. Vaak vind ik dat een powerpoint juist helpt bij het geven van de structuur van een presentatie, maar bij deze presentatie was er maar 1 slide.
-
-Overigens vond ik het ook leuk en interessant dat hij allemaal hardware mee had en dat heeft laten zien.
+Ik vond de presentatie heel interessant, leuke voorbeelden en leuke demo's had alleen soms een beetje moeite om het te volgen i.v.m. de structuur van de presentatie, maar dat ligt meer aan mijn concentratie vermogen.
