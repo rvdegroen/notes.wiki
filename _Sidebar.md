@@ -50,3 +50,4 @@
 - [Wimer Hazenberg](https://github.com/rvdegroen/notes/wiki/Wimer-Hazenberg) ✔✔
 - [Roos Verkade](https://github.com/rvdegroen/notes/wiki/Roos-Verkade) ✔✔
 - [Kilian Valkhof](https://github.com/rvdegroen/notes/wiki/Kilian-Valkhof) ✔✔
+- [Niels Leenheer](https://github.com/rvdegroen/notes/wiki/Niels-Leenheer)
