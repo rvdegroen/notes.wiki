@@ -53,3 +53,4 @@
 - [Kilian Valkhof](https://github.com/rvdegroen/notes/wiki/Kilian-Valkhof) ✔✔
 - [Niels Leenheer](https://github.com/rvdegroen/notes/wiki/Niels-Leenheer)
 - [Hidde de Vries](https://github.com/rvdegroen/notes/wiki/Hidde-de-Vries)
+- [Servin](https://github.com/rvdegroen/notes/wiki/Servin)
