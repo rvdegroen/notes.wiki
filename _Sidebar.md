@@ -43,6 +43,7 @@
 - [Deanna Bosschert](https://github.com/rvdegroen/notes/wiki/Deanna-Bosschert) ✔✔
 - [Cyd Stumpel](https://github.com/rvdegroen/notes/wiki/Cyd-Stumpel) ✔✔
 - [Aaron Gustafson](https://github.com/rvdegroen/notes/wiki/Aaron-Gustafson) ✔✔
+- [NXT Museum | Foreign Nature](https://github.com/rvdegroen/notes/wiki/NXT_museum)
 - [Extra Notes](https://github.com/rvdegroen/notes/wiki/Extra-Notes)
 
 ## Other Guests Lectures
