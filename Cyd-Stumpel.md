@@ -39,11 +39,7 @@ Lenis works good for smooth scroll, because it will go to the right position. Th
 
 # Tips
 
-# <<<<<<< HEAD
-
 There are a few tips that Cyd Stumpel has given us when making your website:
-
-> > > > > > > 5c26ede228daf45d66f8d43f1f2f98ecb1ed74d5
 
 1. Rethink your defaults, your resets, your go-to code snippets
 2. Add text alternatives to letter/word/line animations
@@ -53,23 +49,19 @@ There are a few tips that Cyd Stumpel has given us when making your website:
 - She follows greensock on twitter to keep updated (GSAP)
 - She also recommends to look at awwwards, for inspiration and maybe also what not to do
 
-<<<<<<< HEAD
-
 # Live Coding
 
 Ze gebruikte GSAP en SplitText om de text te splitten. Verde
 
 aria-hidden="true" - text wordt niet voorgelezen voor screenreaders
 
-add.()"prefers-reduce-motion))
+`add.()"prefers-reduce-motion`
 
-stagger: amount = hoelang een animatie duurt
+`stagger`: amount = hoelang een animatie duurt
 
 alle letters astaan in losse spannetjes: command find gebruiken: split.revert na de hele animatie
 
-# Questions
-
-- # hoe zet je dan wel text alternative to letter animations?
+# hoe zet je dan wel text alternative to letter animations?
 
 # Live Coding notes
 
