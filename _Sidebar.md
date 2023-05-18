@@ -46,8 +46,11 @@
 - [Niels Leenheer](https://github.com/rvdegroen/notes/wiki/Niels-Leenheer) ✔✔
 - [Hidde de Vries](https://github.com/rvdegroen/notes/wiki/Hidde-de-Vries) ✔✔
 - [Servin](https://github.com/rvdegroen/notes/wiki/Servin) ✔✔
-- [NXT Museum | Foreign Nature](https://github.com/rvdegroen/notes/wiki/NXT_museum)
 - [Extra Notes](https://github.com/rvdegroen/notes/wiki/Extra-Notes)
+
+## Weekly Nerd Essays
+
+- [NXT Museum | Foreign Nature](https://github.com/rvdegroen/notes/wiki/NXT_museum)
 
 ## Other Guests Lectures
 
