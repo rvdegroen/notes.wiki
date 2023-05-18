@@ -1,4 +1,4 @@
-# Over Serving
+# Over Servin
 
 Servin werkt bij lvl30wizards en hij is mede-eigenaar. Hij gaat het hebben over 3D & Three.js. Hij komt van MBO MediaCollege en kwam op CMD. Hij is ook een eigen bedrijfje begonnen. Hij heeft gewerkt als freelancer en een soort "full-stack developer".
 
