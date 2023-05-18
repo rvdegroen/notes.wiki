@@ -44,6 +44,9 @@
 - [Cyd Stumpel](https://github.com/rvdegroen/notes/wiki/Cyd-Stumpel) ✔✔
 - [Aaron Gustafson](https://github.com/rvdegroen/notes/wiki/Aaron-Gustafson) ✔✔
 - [NXT Museum | Foreign Nature](https://github.com/rvdegroen/notes/wiki/NXT_museum)
+- [Niels Leenheer](https://github.com/rvdegroen/notes/wiki/Niels-Leenheer) ✔✔
+- [Hidde de Vries](https://github.com/rvdegroen/notes/wiki/Hidde-de-Vries) ✔✔
+- [Servin](https://github.com/rvdegroen/notes/wiki/Servin) ✔✔
 - [Extra Notes](https://github.com/rvdegroen/notes/wiki/Extra-Notes)
 
 ## Other Guests Lectures
@@ -52,6 +55,3 @@
 - [Wimer Hazenberg](https://github.com/rvdegroen/notes/wiki/Wimer-Hazenberg) ✔✔
 - [Roos Verkade](https://github.com/rvdegroen/notes/wiki/Roos-Verkade) ✔✔
 - [Kilian Valkhof](https://github.com/rvdegroen/notes/wiki/Kilian-Valkhof) ✔✔
-- [Niels Leenheer](https://github.com/rvdegroen/notes/wiki/Niels-Leenheer)
-- [Hidde de Vries](https://github.com/rvdegroen/notes/wiki/Hidde-de-Vries)
-- [Servin](https://github.com/rvdegroen/notes/wiki/Servin)
