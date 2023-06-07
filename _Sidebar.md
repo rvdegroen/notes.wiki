@@ -45,6 +45,7 @@
 - [Aaron Gustafson](https://github.com/rvdegroen/notes/wiki/Aaron-Gustafson) ✔✔
 - [Niels Leenheer](https://github.com/rvdegroen/notes/wiki/Niels-Leenheer) ✔✔
 - [Hidde de Vries](https://github.com/rvdegroen/notes/wiki/Hidde-de-Vries) ✔✔
+- [Chanel Mepschen](https://github.com/rvdegroen/notes/wiki/Chanel-Mepschen)
 - [Servin](https://github.com/rvdegroen/notes/wiki/Servin) ✔✔
 - [Extra Notes](https://github.com/rvdegroen/notes/wiki/Extra-Notes)
 
