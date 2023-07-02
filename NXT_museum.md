@@ -9,8 +9,7 @@ Door het geluid van Ben te gebruiken, zorgt dit voor een betere belevenis van de
 
 ## Fractals
 
-Fractals zijn complexe wiskundige formules die zelfgelijkvormigheid vertonen op verschillende schalen. Fractals zijn ook gevonden in natuurkunde en in het universum, denk aan sterrenstelsels met hiërarchische patronen,…
-[02:50, 16-05-2023] 🌸Roshnie🌸: Julius Horsthuis & Ben Lukas Boysen | Foreign Nature
+Fractals zijn complexe wiskundige formules die zelfgelijkvormigheid vertonen op verschillende schalen. Fractals zijn ook gevonden in natuurkunde en in het universum, denk aan sterrenstelsels met hiërarchische patronen.
 
 # Beschrijving
 

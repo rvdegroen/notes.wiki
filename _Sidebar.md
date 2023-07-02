@@ -32,6 +32,7 @@
 
 - [Hash Routing](https://github.com/rvdegroen/notes/wiki/Hash-Routing)✔✔
 - [Templating engine](https://github.com/rvdegroen/notes/wiki/templating) ✔✔
+- [Service worker](https://github.com/rvdegroen/notes/wiki/templating) ✔✔
 
 ## Deployment
 
@@ -47,11 +48,14 @@
 - [Hidde de Vries](https://github.com/rvdegroen/notes/wiki/Hidde-de-Vries) ✔✔
 - [Chanel Mepschen](https://github.com/rvdegroen/notes/wiki/Chanel-Mepschen)
 - [Servin](https://github.com/rvdegroen/notes/wiki/Servin) ✔✔
+- [Brian Bawuah](https://github.com/rvdegroen/notes/wiki/Brian-Bawuah) ✔✔
+- [Kilian Valkhof](https://github.com/rvdegroen/notes/wiki/Kilian-Valkhof) ✔✔
 - [Extra Notes](https://github.com/rvdegroen/notes/wiki/Extra-Notes)
 
 ## Weekly Nerd Essays
 
 - [NXT Museum | Foreign Nature](https://github.com/rvdegroen/notes/wiki/NXT_museum)
+- dialogs & modals, three.js,
 
 ## Other Guests Lectures
 
